@@ -40,90 +40,90 @@
   "ZEC",
   "ZRO"
  ],
- "as_of": "2026-11-28T08:00:00+00:00",
- "generated": "2026-11-28T15:45:20Z",
+ "as_of": "2026-11-29T08:00:00+00:00",
+ "generated": "2026-11-29T15:46:56Z",
  "capital": 1000.0,
  "invested": 0.0,
  "coins": [
   {
-   "sym": "LINK",
-   "price": 9.144,
-   "score": 0.194,
-   "weight": 0.0,
-   "eur": 0.0,
-   "chg7d": 0.0814
-  },
-  {
    "sym": "FET",
-   "price": 0.123,
-   "score": 0.13,
+   "price": 0.1194,
+   "score": 0.119,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.1274
+   "chg7d": 0.0944
   },
   {
    "sym": "LTC",
-   "price": 44.09,
-   "score": 0.126,
+   "price": 42.96,
+   "score": 0.111,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.1288
+   "chg7d": 0.0775
   },
   {
    "sym": "BCH",
-   "price": 206.4,
-   "score": 0.104,
+   "price": 205.8,
+   "score": 0.103,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.075
+   "chg7d": 0.0357
+  },
+  {
+   "sym": "LINK",
+   "price": 9.155,
+   "score": 0.096,
+   "weight": 0.0,
+   "eur": 0.0,
+   "chg7d": 0.0401
   },
   {
    "sym": "QNT",
-   "price": 141.48,
-   "score": 0.044,
+   "price": 138.98,
+   "score": 0.043,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.051
+   "chg7d": -0.0272
   },
   {
    "sym": "U",
-   "price": 1.0001,
-   "score": 0.03,
-   "weight": 0.0,
-   "eur": 0.0,
-   "chg7d": -0.0007
-  },
-  {
-   "sym": "INJ",
-   "price": 6.178,
+   "price": 1.0002,
    "score": 0.019,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.0183
+   "chg7d": -0.0009
+  },
+  {
+   "sym": "INJ",
+   "price": 6.106,
+   "score": 0.017,
+   "weight": 0.0,
+   "eur": 0.0,
+   "chg7d": -0.0158
   },
   {
    "sym": "NEAR",
-   "price": 2.987,
-   "score": 0.012,
+   "price": 2.915,
+   "score": 0.01,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.0695
+   "chg7d": -0.0231
   },
   {
    "sym": "PEPE",
-   "price": 3.44e-06,
-   "score": 0.009,
+   "price": 3.38e-06,
+   "score": 0.006,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.0238
+   "chg7d": -0.0117
   },
   {
-   "sym": "DOGE",
-   "price": 0.05674,
-   "score": 0.009,
+   "sym": "AAVE",
+   "price": 90.88,
+   "score": 0.0,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.0552
+   "chg7d": -0.0786
   }
  ],
  "paper": true
