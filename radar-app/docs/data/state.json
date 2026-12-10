@@ -2,12 +2,11 @@
  "version": "v3 · top 40",
  "source": "binance",
  "bitget_filter": true,
- "universe_size": 35,
+ "universe_size": 34,
  "universe": [
   "AAVE",
   "ADA",
   "ARB",
-  "ASTER",
   "AVAX",
   "BCH",
   "BNB",
@@ -40,90 +39,90 @@
   "ZEC",
   "ZRO"
  ],
- "as_of": "2026-12-09T16:00:00+00:00",
- "generated": "2026-12-09T21:28:56Z",
+ "as_of": "2026-12-10T16:00:00+00:00",
+ "generated": "2026-12-10T23:16:21Z",
  "capital": 1000.0,
  "invested": 0.0,
  "coins": [
   {
    "sym": "INIT",
-   "price": 0.16279,
-   "score": 0.195,
+   "price": 0.14264,
+   "score": 0.211,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.6569
-  },
-  {
-   "sym": "ENA",
-   "price": 0.099,
-   "score": 0.105,
-   "weight": 0.0,
-   "eur": 0.0,
-   "chg7d": -0.0713
+   "chg7d": 0.3751
   },
   {
    "sym": "PEPE",
-   "price": 3.62e-06,
-   "score": 0.056,
+   "price": 3.63e-06,
+   "score": 0.048,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.0523
+   "chg7d": 0.1238
   },
   {
    "sym": "U",
-   "price": 1.0003,
-   "score": 0.04,
+   "price": 1.0007,
+   "score": 0.046,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.0004
-  },
-  {
-   "sym": "XLM",
-   "price": 0.1219,
-   "score": 0.025,
-   "weight": 0.0,
-   "eur": 0.0,
-   "chg7d": -0.0081
-  },
-  {
-   "sym": "QNT",
-   "price": 117.9,
-   "score": 0.014,
-   "weight": 0.0,
-   "eur": 0.0,
-   "chg7d": -0.1906
+   "chg7d": 0.0006
   },
   {
    "sym": "AAVE",
-   "price": 90.81,
-   "score": 0.012,
+   "price": 92.55,
+   "score": 0.032,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": -0.0633
+   "chg7d": 0.0385
   },
   {
-   "sym": "ADA",
-   "price": 0.1298,
-   "score": 0.0,
+   "sym": "ENA",
+   "price": 0.0973,
+   "score": 0.016,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": -0.117
+   "chg7d": 0.0021
   },
   {
-   "sym": "BCH",
-   "price": 185.5,
-   "score": 0.0,
+   "sym": "QNT",
+   "price": 118.32,
+   "score": 0.01,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": -0.1396
+   "chg7d": -0.1258
+  },
+  {
+   "sym": "XLM",
+   "price": 0.1191,
+   "score": 0.01,
+   "weight": 0.0,
+   "eur": 0.0,
+   "chg7d": 0.0357
   },
   {
    "sym": "ARB",
-   "price": 0.1002,
+   "price": 0.0994,
    "score": 0.0,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": -0.1559
+   "chg7d": -0.1364
+  },
+  {
+   "sym": "BCH",
+   "price": 184.1,
+   "score": 0.0,
+   "weight": 0.0,
+   "eur": 0.0,
+   "chg7d": -0.0795
+  },
+  {
+   "sym": "ADA",
+   "price": 0.1274,
+   "score": 0.0,
+   "weight": 0.0,
+   "eur": 0.0,
+   "chg7d": -0.0687
   }
  ],
  "paper": true
