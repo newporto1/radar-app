@@ -1246,5 +1246,41 @@
   "as_of": "2026-12-14T20:00:00+00:00",
   "done": false,
   "id": "2026-12-14_INIT_FECHAR"
+ },
+ {
+  "type": "ABRIR",
+  "sym": "ENA",
+  "from_eur": 0.0,
+  "to_eur": 93.9,
+  "delta_eur": 93.9,
+  "price": 0.1141,
+  "score": 0.334,
+  "as_of": "2026-12-18T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-18_ENA_ABRIR"
+ },
+ {
+  "type": "ABRIR",
+  "sym": "INIT",
+  "from_eur": 0.0,
+  "to_eur": 52.6,
+  "delta_eur": 52.6,
+  "price": 0.2521,
+  "score": 0.481,
+  "as_of": "2026-12-18T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-18_INIT_ABRIR"
+ },
+ {
+  "type": "ABRIR",
+  "sym": "PEPE",
+  "from_eur": 0.0,
+  "to_eur": 116.4,
+  "delta_eur": 116.4,
+  "price": 3.75e-06,
+  "score": 0.306,
+  "as_of": "2026-12-18T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-18_PEPE_ABRIR"
  }
 ]
