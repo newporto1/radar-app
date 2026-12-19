@@ -1282,5 +1282,29 @@
   "as_of": "2026-12-18T08:00:00+00:00",
   "done": false,
   "id": "2026-12-18_PEPE_ABRIR"
+ },
+ {
+  "type": "ABRIR",
+  "sym": "MMT",
+  "from_eur": 0.0,
+  "to_eur": 60.2,
+  "delta_eur": 60.2,
+  "price": 0.1869,
+  "score": 0.345,
+  "as_of": "2026-12-19T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-19_MMT_ABRIR"
+ },
+ {
+  "type": "ABRIR",
+  "sym": "WLD",
+  "from_eur": 0.0,
+  "to_eur": 103.2,
+  "delta_eur": 103.2,
+  "price": 0.2569,
+  "score": 0.338,
+  "as_of": "2026-12-19T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-19_WLD_ABRIR"
  }
 ]

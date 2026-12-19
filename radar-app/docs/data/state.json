@@ -35,96 +35,96 @@
   "UNI",
   "U",
   "WLD",
-  "WLFI",
   "XLM",
+  "XPL",
   "XRP",
   "ZEC",
   "ZRO"
  ],
- "as_of": "2026-12-18T08:00:00+00:00",
- "generated": "2026-12-18T13:09:05Z",
+ "as_of": "2026-12-19T08:00:00+00:00",
+ "generated": "2026-12-19T12:39:01Z",
  "capital": 1000.0,
- "invested": 0.2629,
+ "invested": 0.5078,
  "coins": [
   {
    "sym": "PEPE",
-   "price": 3.75e-06,
-   "score": 0.306,
-   "weight": 0.1164,
-   "eur": 116.43,
-   "chg7d": 0.0475
+   "price": 4.18e-06,
+   "score": 0.432,
+   "weight": 0.1618,
+   "eur": 161.78,
+   "chg7d": 0.1515
   },
   {
    "sym": "ENA",
-   "price": 0.1141,
-   "score": 0.334,
-   "weight": 0.0939,
-   "eur": 93.95,
-   "chg7d": 0.1861
-  },
-  {
-   "sym": "INIT",
-   "price": 0.2521,
-   "score": 0.481,
-   "weight": 0.0526,
-   "eur": 52.56,
-   "chg7d": 0.8899
-  },
-  {
-   "sym": "TRX",
-   "price": 0.2816,
-   "score": 0.214,
-   "weight": 0.0,
-   "eur": 0.0,
-   "chg7d": 0.043
-  },
-  {
-   "sym": "MMT",
-   "price": 0.1401,
-   "score": 0.211,
-   "weight": 0.0,
-   "eur": 0.0,
-   "chg7d": 0.2599
+   "price": 0.1232,
+   "score": 0.442,
+   "weight": 0.1268,
+   "eur": 126.79,
+   "chg7d": 0.2495
   },
   {
    "sym": "WLD",
-   "price": 0.2215,
-   "score": 0.206,
-   "weight": 0.0,
-   "eur": 0.0,
-   "chg7d": 0.0971
+   "price": 0.2569,
+   "score": 0.338,
+   "weight": 0.1032,
+   "eur": 103.25,
+   "chg7d": 0.2768
   },
   {
-   "sym": "TAO",
-   "price": 157.3,
-   "score": 0.202,
-   "weight": 0.0,
-   "eur": 0.0,
-   "chg7d": 0.0833
+   "sym": "MMT",
+   "price": 0.1869,
+   "score": 0.345,
+   "weight": 0.0602,
+   "eur": 60.18,
+   "chg7d": 0.6452
   },
   {
-   "sym": "UNI",
-   "price": 4.01,
-   "score": 0.181,
-   "weight": 0.0,
-   "eur": 0.0,
-   "chg7d": 0.0603
+   "sym": "INIT",
+   "price": 0.32253,
+   "score": 0.501,
+   "weight": 0.0558,
+   "eur": 55.77,
+   "chg7d": 1.106
   },
   {
    "sym": "LTC",
-   "price": 40.69,
-   "score": 0.153,
+   "price": 43.31,
+   "score": 0.259,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.1142
+   "chg7d": 0.1139
   },
   {
-   "sym": "U",
-   "price": 1.00098,
-   "score": 0.125,
+   "sym": "PUMP",
+   "price": 0.002849,
+   "score": 0.256,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.0002
+   "chg7d": 0.218
+  },
+  {
+   "sym": "TAO",
+   "price": 181.1,
+   "score": 0.239,
+   "weight": 0.0,
+   "eur": 0.0,
+   "chg7d": 0.237
+  },
+  {
+   "sym": "AAVE",
+   "price": 96.17,
+   "score": 0.231,
+   "weight": 0.0,
+   "eur": 0.0,
+   "chg7d": 0.0933
+  },
+  {
+   "sym": "TRX",
+   "price": 0.2826,
+   "score": 0.23,
+   "weight": 0.0,
+   "eur": 0.0,
+   "chg7d": 0.0401
   }
  ],
  "paper": true
