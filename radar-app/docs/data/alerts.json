@@ -1306,5 +1306,17 @@
   "as_of": "2026-12-19T08:00:00+00:00",
   "done": false,
   "id": "2026-12-19_WLD_ABRIR"
+ },
+ {
+  "type": "FECHAR",
+  "sym": "MMT",
+  "from_eur": 60.2,
+  "to_eur": 0.0,
+  "delta_eur": -60.2,
+  "price": 0.1453,
+  "score": 0.121,
+  "as_of": "2026-12-20T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-20_MMT_FECHAR"
  }
 ]
