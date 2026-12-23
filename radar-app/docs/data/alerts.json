@@ -1330,5 +1330,29 @@
   "as_of": "2026-12-22T08:00:00+00:00",
   "done": false,
   "id": "2026-12-22_INIT_FECHAR"
+ },
+ {
+  "type": "FECHAR",
+  "sym": "ENA",
+  "from_eur": 110.7,
+  "to_eur": 0.0,
+  "delta_eur": -110.7,
+  "price": 0.12,
+  "score": 0.257,
+  "as_of": "2026-12-23T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-23_ENA_FECHAR"
+ },
+ {
+  "type": "FECHAR",
+  "sym": "WLD",
+  "from_eur": 109.3,
+  "to_eur": 0.0,
+  "delta_eur": -109.3,
+  "price": 0.246,
+  "score": 0.246,
+  "as_of": "2026-12-23T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-23_WLD_FECHAR"
  }
 ]
