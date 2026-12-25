@@ -1378,5 +1378,29 @@
   "as_of": "2026-12-24T08:00:00+00:00",
   "done": false,
   "id": "2026-12-24_TRX_ABRIR"
+ },
+ {
+  "type": "ABRIR",
+  "sym": "ETH",
+  "from_eur": 0.0,
+  "to_eur": 151.8,
+  "delta_eur": 151.8,
+  "price": 1610.17,
+  "score": 0.31,
+  "as_of": "2026-12-25T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-25_ETH_ABRIR"
+ },
+ {
+  "type": "ABRIR",
+  "sym": "STRK",
+  "from_eur": 0.0,
+  "to_eur": 58.8,
+  "delta_eur": 58.8,
+  "price": 0.06304,
+  "score": 0.342,
+  "as_of": "2026-12-25T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-25_STRK_ABRIR"
  }
 ]
