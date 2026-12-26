@@ -2,7 +2,7 @@
  "version": "v3 · top 40",
  "source": "binance",
  "bitget_filter": true,
- "universe_size": 32,
+ "universe_size": 31,
  "universe": [
   "AAVE",
   "ADA",
@@ -33,94 +33,93 @@
   "U",
   "WLD",
   "XLM",
-  "XPL",
   "XRP",
   "ZEC"
  ],
- "as_of": "2026-12-25T08:00:00+00:00",
- "generated": "2026-12-25T14:09:39Z",
+ "as_of": "2026-12-26T08:00:00+00:00",
+ "generated": "2026-12-26T13:33:29Z",
  "capital": 1000.0,
- "invested": 0.8878,
+ "invested": 0.9059,
  "coins": [
   {
    "sym": "TRX",
-   "price": 0.2859,
-   "score": 0.343,
+   "price": 0.2862,
+   "score": 0.344,
    "weight": 0.4,
    "eur": 400.0,
-   "chg7d": 0.0153
+   "chg7d": 0.0127
   },
   {
    "sym": "ETH",
-   "price": 1610.17,
-   "score": 0.31,
-   "weight": 0.1518,
-   "eur": 151.82,
-   "chg7d": 0.1179
+   "price": 1574.06,
+   "score": 0.314,
+   "weight": 0.1567,
+   "eur": 156.68,
+   "chg7d": 0.0068
   },
   {
    "sym": "PUMP",
-   "price": 0.003111,
-   "score": 0.452,
-   "weight": 0.1461,
-   "eur": 146.07,
-   "chg7d": 0.1906
+   "price": 0.003092,
+   "score": 0.473,
+   "weight": 0.1566,
+   "eur": 156.61,
+   "chg7d": 0.0853
   },
   {
    "sym": "PEPE",
-   "price": 4.02e-06,
-   "score": 0.312,
-   "weight": 0.1311,
-   "eur": 131.11,
-   "chg7d": 0.072
+   "price": 3.89e-06,
+   "score": 0.302,
+   "weight": 0.1301,
+   "eur": 130.08,
+   "chg7d": -0.0694
   },
   {
    "sym": "STRK",
-   "price": 0.06304,
-   "score": 0.342,
-   "weight": 0.0588,
-   "eur": 58.79,
-   "chg7d": 0.5391
+   "price": 0.06006,
+   "score": 0.354,
+   "weight": 0.0625,
+   "eur": 62.55,
+   "chg7d": 0.2792
   },
   {
    "sym": "ENA",
-   "price": 0.1339,
-   "score": 0.298,
+   "price": 0.128,
+   "score": 0.29,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.1735
+   "chg7d": 0.039
   },
   {
    "sym": "WLD",
-   "price": 0.2636,
-   "score": 0.279,
+   "price": 0.2595,
+   "score": 0.275,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.1901
+   "chg7d": 0.0101
   },
   {
    "sym": "BTC",
-   "price": 50343.18,
-   "score": 0.218,
+   "price": 49282.84,
+   "score": 0.23,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.1304
+   "chg7d": 0.0435
   },
   {
    "sym": "XRP",
-   "price": 0.8302,
-   "score": 0.212,
+   "price": 0.8042,
+   "score": 0.22,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.0919
+   "chg7d": 0.0059
   },
   {
    "sym": "INJ",
-   "price": 5.265,
-   "score": 0.197,
+   "price": 5.107,
+   "score": 0.199,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.1166
+   "chg7d": 0.0141
   }
  ],
  "paper": true
