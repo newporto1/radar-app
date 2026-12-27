@@ -1402,5 +1402,53 @@
   "as_of": "2026-12-25T08:00:00+00:00",
   "done": false,
   "id": "2026-12-25_STRK_ABRIR"
+ },
+ {
+  "type": "FECHAR",
+  "sym": "ETH",
+  "from_eur": 156.7,
+  "to_eur": 0.0,
+  "delta_eur": -156.7,
+  "price": 1598.48,
+  "score": 0.318,
+  "as_of": "2026-12-27T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-27_ETH_FECHAR"
+ },
+ {
+  "type": "FECHAR",
+  "sym": "PEPE",
+  "from_eur": 130.1,
+  "to_eur": 0.0,
+  "delta_eur": -130.1,
+  "price": 3.82e-06,
+  "score": 0.118,
+  "as_of": "2026-12-27T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-27_PEPE_FECHAR"
+ },
+ {
+  "type": "ABRIR",
+  "sym": "TAO",
+  "from_eur": 0.0,
+  "to_eur": 151.8,
+  "delta_eur": 151.8,
+  "price": 185.7,
+  "score": 0.351,
+  "as_of": "2026-12-27T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-27_TAO_ABRIR"
+ },
+ {
+  "type": "ABRIR",
+  "sym": "UNI",
+  "from_eur": 0.0,
+  "to_eur": 151.4,
+  "delta_eur": 151.4,
+  "price": 4.658,
+  "score": 0.327,
+  "as_of": "2026-12-27T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-27_UNI_ABRIR"
  }
 ]
