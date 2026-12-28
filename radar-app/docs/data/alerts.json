@@ -1450,5 +1450,41 @@
   "as_of": "2026-12-27T08:00:00+00:00",
   "done": false,
   "id": "2026-12-27_UNI_ABRIR"
+ },
+ {
+  "type": "FECHAR",
+  "sym": "STRK",
+  "from_eur": 63.2,
+  "to_eur": 0.0,
+  "delta_eur": -63.2,
+  "price": 0.05506,
+  "score": 0.247,
+  "as_of": "2026-12-28T12:00:00+00:00",
+  "done": false,
+  "id": "2026-12-28_STRK_FECHAR"
+ },
+ {
+  "type": "FECHAR",
+  "sym": "TRX",
+  "from_eur": 400.0,
+  "to_eur": 0.0,
+  "delta_eur": -400.0,
+  "price": 0.2832,
+  "score": 0.235,
+  "as_of": "2026-12-28T12:00:00+00:00",
+  "done": false,
+  "id": "2026-12-28_TRX_FECHAR"
+ },
+ {
+  "type": "FECHAR",
+  "sym": "UNI",
+  "from_eur": 151.4,
+  "to_eur": 0.0,
+  "delta_eur": -151.4,
+  "price": 4.475,
+  "score": 0.232,
+  "as_of": "2026-12-28T12:00:00+00:00",
+  "done": false,
+  "id": "2026-12-28_UNI_FECHAR"
  }
 ]
