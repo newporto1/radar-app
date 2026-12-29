@@ -36,90 +36,90 @@
   "XRP",
   "ZEC"
  ],
- "as_of": "2026-12-28T12:00:00+00:00",
- "generated": "2026-12-28T17:04:15Z",
+ "as_of": "2026-12-29T08:00:00+00:00",
+ "generated": "2026-12-29T15:18:24Z",
  "capital": 1000.0,
- "invested": 0.3119,
+ "invested": 0.304,
  "coins": [
   {
    "sym": "PUMP",
-   "price": 0.003163,
-   "score": 0.482,
-   "weight": 0.1599,
-   "eur": 159.86,
-   "chg7d": 0.2017
-  },
-  {
-   "sym": "TAO",
-   "price": 176.1,
-   "score": 0.348,
-   "weight": 0.1521,
-   "eur": 152.09,
-   "chg7d": 0.0577
-  },
-  {
-   "sym": "ENA",
-   "price": 0.1219,
-   "score": 0.25,
-   "weight": 0.0,
-   "eur": 0.0,
-   "chg7d": 0.0074
-  },
-  {
-   "sym": "STRK",
-   "price": 0.05506,
-   "score": 0.247,
-   "weight": 0.0,
-   "eur": 0.0,
-   "chg7d": 0.126
-  },
-  {
-   "sym": "TRX",
-   "price": 0.2832,
-   "score": 0.235,
-   "weight": 0.0,
-   "eur": 0.0,
-   "chg7d": 0.0107
+   "price": 0.003492,
+   "score": 0.496,
+   "weight": 0.1585,
+   "eur": 158.49,
+   "chg7d": 0.3545
   },
   {
    "sym": "UNI",
-   "price": 4.475,
-   "score": 0.232,
+   "price": 4.661,
+   "score": 0.328,
+   "weight": 0.1455,
+   "eur": 145.51,
+   "chg7d": 0.1053
+  },
+  {
+   "sym": "TAO",
+   "price": 174.7,
+   "score": 0.246,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.0402
+   "chg7d": 0.0562
+  },
+  {
+   "sym": "ENA",
+   "price": 0.1225,
+   "score": 0.23,
+   "weight": 0.0,
+   "eur": 0.0,
+   "chg7d": 0.0355
   },
   {
    "sym": "INIT",
-   "price": 0.28223,
-   "score": 0.222,
+   "price": 0.25497,
+   "score": 0.229,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.098
+   "chg7d": 0.0805
+  },
+  {
+   "sym": "TRX",
+   "price": 0.2868,
+   "score": 0.226,
+   "weight": 0.0,
+   "eur": 0.0,
+   "chg7d": 0.0287
   },
   {
    "sym": "ETH",
-   "price": 1541.23,
-   "score": 0.211,
+   "price": 1548.71,
+   "score": 0.204,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.0401
+   "chg7d": 0.0552
+  },
+  {
+   "sym": "STRK",
+   "price": 0.0543,
+   "score": 0.132,
+   "weight": 0.0,
+   "eur": 0.0,
+   "chg7d": 0.1784
   },
   {
    "sym": "WLD",
-   "price": 0.241,
-   "score": 0.131,
+   "price": 0.2423,
+   "score": 0.121,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.0229
+   "chg7d": -0.0296
   },
   {
    "sym": "BTC",
-   "price": 48553.92,
-   "score": 0.128,
+   "price": 48287.06,
+   "score": 0.116,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.0745
+   "chg7d": 0.0665
   }
  ],
  "paper": true
