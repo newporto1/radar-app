@@ -1510,5 +1510,41 @@
   "as_of": "2026-12-29T08:00:00+00:00",
   "done": false,
   "id": "2026-12-29_UNI_ABRIR"
+ },
+ {
+  "type": "ABRIR",
+  "sym": "ALGO",
+  "from_eur": 0.0,
+  "to_eur": 117.2,
+  "delta_eur": 117.2,
+  "price": 0.119,
+  "score": 0.372,
+  "as_of": "2026-12-30T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-30_ALGO_ABRIR"
+ },
+ {
+  "type": "FECHAR",
+  "sym": "UNI",
+  "from_eur": 145.5,
+  "to_eur": 0.0,
+  "delta_eur": -145.5,
+  "price": 4.66,
+  "score": 0.235,
+  "as_of": "2026-12-30T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-30_UNI_FECHAR"
+ },
+ {
+  "type": "ABRIR",
+  "sym": "ZEC",
+  "from_eur": 0.0,
+  "to_eur": 93.2,
+  "delta_eur": 93.2,
+  "price": 946.1,
+  "score": 0.357,
+  "as_of": "2026-12-30T08:00:00+00:00",
+  "done": false,
+  "id": "2026-12-30_ZEC_ABRIR"
  }
 ]
