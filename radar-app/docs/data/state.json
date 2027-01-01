@@ -2,18 +2,16 @@
  "version": "v3 · top 40",
  "source": "binance",
  "bitget_filter": true,
- "universe_size": 32,
+ "universe_size": 30,
  "universe": [
   "AAVE",
   "ADA",
   "ALGO",
   "ARB",
   "AVAX",
-  "BCH",
   "BNB",
   "BTC",
   "DOGE",
-  "EDEN",
   "ENA",
   "ETH",
   "FET",
@@ -37,90 +35,90 @@
   "XRP",
   "ZEC"
  ],
- "as_of": "2026-12-31T08:00:00+00:00",
- "generated": "2026-12-31T14:48:15Z",
+ "as_of": "2027-01-01T08:00:00+00:00",
+ "generated": "2027-01-01T15:15:20Z",
  "capital": 1000.0,
- "invested": 0.7322,
+ "invested": 0.7963,
  "coins": [
   {
    "sym": "UNI",
-   "price": 5.01,
+   "price": 4.843,
    "score": 0.449,
-   "weight": 0.1978,
-   "eur": 197.81,
-   "chg7d": 0.1201
-  },
-  {
-   "sym": "PUMP",
-   "price": 0.003682,
-   "score": 0.511,
-   "weight": 0.1625,
-   "eur": 162.52,
-   "chg7d": 0.2323
-  },
-  {
-   "sym": "ALGO",
-   "price": 0.1171,
-   "score": 0.405,
-   "weight": 0.1308,
-   "eur": 130.82,
-   "chg7d": 0.0714
-  },
-  {
-   "sym": "ZEC",
-   "price": 1054.3,
-   "score": 0.486,
-   "weight": 0.1287,
-   "eur": 128.75,
-   "chg7d": 0.4005
-  },
-  {
-   "sym": "STRK",
-   "price": 0.08282,
-   "score": 0.609,
-   "weight": 0.1123,
-   "eur": 112.35,
-   "chg7d": 0.3785
+   "weight": 0.2004,
+   "eur": 200.43,
+   "chg7d": 0.0635
   },
   {
    "sym": "ETH",
-   "price": 1642.32,
-   "score": 0.313,
-   "weight": 0.0,
-   "eur": 0.0,
-   "chg7d": 0.0502
+   "price": 1614.0,
+   "score": 0.311,
+   "weight": 0.1715,
+   "eur": 171.5,
+   "chg7d": 0.0024
   },
   {
-   "sym": "BTC",
-   "price": 51068.96,
-   "score": 0.307,
-   "weight": 0.0,
-   "eur": 0.0,
-   "chg7d": 0.0569
+   "sym": "PUMP",
+   "price": 0.003686,
+   "score": 0.519,
+   "weight": 0.168,
+   "eur": 168.03,
+   "chg7d": 0.1848
   },
   {
-   "sym": "BNB",
-   "price": 474.4,
-   "score": 0.285,
+   "sym": "ZEC",
+   "price": 1027.0,
+   "score": 0.51,
+   "weight": 0.1386,
+   "eur": 138.61,
+   "chg7d": 0.2456
+  },
+  {
+   "sym": "STRK",
+   "price": 0.08325,
+   "score": 0.633,
+   "weight": 0.1177,
+   "eur": 117.68,
+   "chg7d": 0.3206
+  },
+  {
+   "sym": "ALGO",
+   "price": 0.1116,
+   "score": 0.297,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.0244
+   "chg7d": 0.0333
   },
   {
    "sym": "NEAR",
-   "price": 2.66,
-   "score": 0.241,
+   "price": 2.666,
+   "score": 0.255,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.1713
+   "chg7d": 0.1724
   },
   {
    "sym": "TRX",
-   "price": 0.2867,
-   "score": 0.23,
+   "price": 0.2872,
+   "score": 0.227,
    "weight": 0.0,
    "eur": 0.0,
-   "chg7d": 0.0028
+   "chg7d": 0.0045
+  },
+  {
+   "sym": "ENA",
+   "price": 0.1291,
+   "score": 0.212,
+   "weight": 0.0,
+   "eur": 0.0,
+   "chg7d": -0.0358
+  },
+  {
+   "sym": "BTC",
+   "price": 49468.14,
+   "score": 0.212,
+   "weight": 0.0,
+   "eur": 0.0,
+   "chg7d": -0.0174
   }
  ],
  "paper": true
